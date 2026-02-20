@@ -7,3 +7,8 @@
     <Work />
   </section>
 </template>
+<script setup>
+useSeoMeta({
+  title: "Planet Biru - Index",
+});
+</script>

@@ -37,3 +37,8 @@
     </div>
   </section>
 </template>
+<script setup>
+useSeoMeta({
+  title: "Planet Biru - About",
+});
+</script>

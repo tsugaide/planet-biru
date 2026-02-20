@@ -1,6 +1,6 @@
 <template>
   <div
-    class="fixed w-3 h-3 bg-white rounded-full mix-blend-difference z-50 translate-full"
+    class="fixed hidden lg:block w-3 h-3 bg-white rounded-full mix-blend-difference z-50 translate-full"
     ref="cursor"
   ></div>
 </template>

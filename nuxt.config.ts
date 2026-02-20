@@ -1,4 +1,3 @@
-// https://nuxt.com/docs/api/configuration/nuxt-config
 export default defineNuxtConfig({
   modules: ["@nuxt/eslint", "@nuxt/ui"],
 
@@ -13,6 +12,12 @@ export default defineNuxtConfig({
   },
 
   compatibilityDate: "2025-01-15",
+
+  app: {
+    head: {
+      link: [{ rel: "icon", type: "image/png", href: "/favicon.png" }],
+    },
+  },
 
   eslint: {
     config: {

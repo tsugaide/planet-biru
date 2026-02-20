@@ -45,3 +45,8 @@
     />
   </section>
 </template>
+<script setup>
+useSeoMeta({
+  title: "Planet Biru - Our Work",
+});
+</script>
