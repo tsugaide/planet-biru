@@ -28,6 +28,7 @@
         <div class="overflow-hidden">
           <a
             ref="work"
+            href="/work"
             class="font-poppins cursor-pointer -skew-x-12 text-2xl flex items-center gap-1 relative font-light after:content-[''] after:w-0 after:h-0 after:bg-white hover:after:w-3 hover:after:h-3 after:rounded-full after:transition-all after:duration-200 translate-y-full"
           >
             Our Work
@@ -36,6 +37,7 @@
         <div class="overflow-hidden">
           <a
             ref="order"
+            href="https://wa.me/6281220406565"
             class="font-poppins cursor-pointer -skew-x-12 text-2xl flex items-center gap-1 relative font-light after:content-[''] after:w-0 after:h-0 after:bg-white hover:after:w-3 hover:after:h-3 after:rounded-full after:transition-all after:duration-200 translate-y-full"
           >
             Order Now
